@@ -1,2 +1,2 @@
 # Python_List
-Some python code in DS Lab
+Some python codes learn in DS Lab
